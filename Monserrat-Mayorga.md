@@ -12,6 +12,7 @@ Carrera: Licenciatura en Ciberseguridad
 Bachiller en Ciencias con Énfasis en Informática  
 
 **Educación Básica**  
+- Pre media 
 - Primaria  
 - Prescolar
 
