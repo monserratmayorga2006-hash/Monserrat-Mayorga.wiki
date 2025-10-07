@@ -16,6 +16,21 @@ Bachiller en Ciencias con Énfasis en Informática
 - Primaria  
 - Prescolar
 
+# Servicios de Soporte Técnico Casero 💪👩‍💻
+
+1. 🛠️ **Reparación de equipos**  
+   Computadoras, laptops y dispositivos electrónicos.
+
+2. 🧹 **Mantenimiento preventivo**  
+   Limpieza de hardware, actualización de software y optimización del sistema.
+
+3. 💻 **Instalación de programas**  
+   Configuración de software, antivirus y herramientas de productividad.
+
+4. 🌐 **Asesoría remota**  
+   Soporte técnico vía llamada, videollamada o chat.
+
+
 
 # Habilidades
 :computer: Soporte y asistencia a usuarios  
