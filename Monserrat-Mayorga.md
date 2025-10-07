@@ -38,12 +38,8 @@ Bachiller en Ciencias con Énfasis en Informática
 
 Si deseas comunicarte con nosotras, puedes hacerlo a través de:
 
-- **Correo electrónico:** soporte@tecnicocasero.com  
-- **Teléfono/WhatsApp:** +507 6000-0000  
-- **Redes sociales:**  
-  - [Facebook](https://www.facebook.com/tecnicocasero)  
-  - [Instagram](https://www.instagram.com/tecnicocasero)  
-  - [Twitter](https://www.twitter.com/tecnicocasero)  
+- **Correo electrónico:** monserrat.mayorga@gmail.com  
+- **Teléfono/WhatsApp:** +507 6860-4203
 
 ¡Estamos listas para ayudarte! 👩‍💻💪
 
